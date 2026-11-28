@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="658" viewBox="0 0 640 658" role="img" aria-label="Kai apps: 35 stars, 1224 downloads">
-  <title>Kai apps: 35 stars, 1,224 downloads</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="658" viewBox="0 0 640 658" role="img" aria-label="Kai apps: 35 stars, 1264 downloads">
+  <title>Kai apps: 35 stars, 1,264 downloads</title>
   <defs>
     <clipPath id="round" clipPathUnits="objectBoundingBox"><rect width="1" height="1" rx="0.22"/></clipPath>
     <clipPath id="card"><rect width="640" height="658" rx="18"/></clipPath>
@@ -34,7 +34,7 @@
   <text x="36" y="46" class="label">TOTAL STARS</text>
   <text x="36" y="98" class="big"><tspan fill="#BCE2E8">★</tspan> 35</text>
   <text x="316" y="46" class="label">TOTAL DOWNLOADS</text>
-  <text x="316" y="98" class="big"><tspan fill="#BCE2E8">↓</tspan> 1,224</text>
+  <text x="316" y="98" class="big"><tspan fill="#BCE2E8">↓</tspan> 1,264</text>
   <text x="548" y="140" class="head" text-anchor="end">DOWNLOADS</text>
   <text x="612" y="140" class="head" text-anchor="end">★</text>
   
@@ -44,7 +44,7 @@
     <text x="106" y="204" class="kind">Video player · v1.18.0</text>
     <rect x="316" y="178" width="140" height="12" rx="6" class="track"/>
     <rect x="316" y="178" width="125" height="12" rx="6" fill="#FF6C9D"/>
-    <text x="548" y="190" class="num" text-anchor="end">358</text>
+    <text x="548" y="190" class="num" text-anchor="end">365</text>
     <text x="612" y="190" class="num star" text-anchor="end">★ 10</text>
   </g>
   <g>
@@ -53,7 +53,7 @@
     <text x="106" y="282" class="kind">Music player · v1.8.0</text>
     <rect x="316" y="256" width="140" height="12" rx="6" class="track"/>
     <rect x="316" y="256" width="140" height="12" rx="6" fill="#FF6C9D"/>
-    <text x="548" y="268" class="num" text-anchor="end">400</text>
+    <text x="548" y="268" class="num" text-anchor="end">410</text>
     <text x="612" y="268" class="num star" text-anchor="end">★ 11</text>
   </g>
   <g>
@@ -61,8 +61,8 @@
     <text x="106" y="337" class="name">KaiRadio</text>
     <text x="106" y="360" class="kind">Radio and podcasts · v1.7.0</text>
     <rect x="316" y="334" width="140" height="12" rx="6" class="track"/>
-    <rect x="316" y="334" width="102" height="12" rx="6" fill="#4FC2F8"/>
-    <text x="548" y="346" class="num" text-anchor="end">292</text>
+    <rect x="316" y="334" width="103" height="12" rx="6" fill="#4FC2F8"/>
+    <text x="548" y="346" class="num" text-anchor="end">303</text>
     <text x="612" y="346" class="num star" text-anchor="end">★ 3</text>
   </g>
   <g>
@@ -70,19 +70,19 @@
     <text x="106" y="415" class="name">KaiReader</text>
     <text x="106" y="438" class="kind">Book reader · v1.3.0</text>
     <rect x="316" y="412" width="140" height="12" rx="6" class="track"/>
-    <rect x="316" y="412" width="20" height="12" rx="6" fill="#F2B54A"/>
-    <text x="548" y="424" class="num" text-anchor="end">58</text>
+    <rect x="316" y="412" width="21" height="12" rx="6" fill="#F2B54A"/>
+    <text x="548" y="424" class="num" text-anchor="end">62</text>
     <text x="612" y="424" class="num star" text-anchor="end">★ 5</text>
   </g>
   <g>
     <image x="36" y="468" width="56" height="56" href="data:image/png;base64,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" clip-path="url(#round)"/>
     <text x="106" y="493" class="name">KaiDrop</text>
-    <text x="106" y="516" class="kind">PC to console transfers · v1.4.0</text>
+    <text x="106" y="516" class="kind">PC to console transfers · v1.4.1</text>
     <rect x="316" y="490" width="140" height="12" rx="6" class="track"/>
-    <rect x="316" y="490" width="41" height="12" rx="6" fill="#5DE0A6"/>
-    <text x="548" y="502" class="num" text-anchor="end">116</text>
+    <rect x="316" y="490" width="42" height="12" rx="6" fill="#5DE0A6"/>
+    <text x="548" y="502" class="num" text-anchor="end">124</text>
     <text x="612" y="502" class="num star" text-anchor="end">★ 6</text>
   </g>
-  <text x="36" y="638" class="foot">GitHub release downloads, Brewstore's included · 2026-11-27</text>
+  <text x="36" y="638" class="foot">GitHub release downloads, Brewstore's included · 2026-11-28</text>
   <text x="612" y="638" class="sign" text-anchor="end">MIZUIRO</text>
 </svg>
