@@ -30,6 +30,7 @@ class App:
     name: str
     kind: str
     accent: str
+    icon: str = ""  # assets/icons/<icon>.png; the repository's name when empty.
 
 
 APPS = (
@@ -39,6 +40,7 @@ APPS = (
     App("kaireader", "KaiReader", "Book reader", "#F2B54A"),
     App("kaicards", "KaiCards", "Flashcards", "#36C8D8"),
     App("kaidrop", "KaiDrop", "PC to console transfers", "#5DE0A6"),
+    App("kanji-lens", "KanjiLens", "Japanese in PC games", "#D9472B", "kanjilens"),
 )
 
 
@@ -76,7 +78,7 @@ def fetch(app: App) -> Stats:
 
 
 def icon_uri(app: App) -> str:
-    data = (ROOT / "assets" / "icons" / f"{app.repo}.png").read_bytes()
+    data = (ROOT / "assets" / "icons" / f"{app.icon or app.repo}.png").read_bytes()
     return "data:image/png;base64," + base64.b64encode(data).decode("ascii")
 
 
@@ -93,31 +95,35 @@ def seal_uri() -> str:
 
 
 def render(stats: list[Stats], today: dt.date) -> str:
-    width, row_h, top = 640, 78, 156
+    # Two columns of apps, as wide as the banner, so the card stays short as apps are added.
+    width, row_h, top, cols = 840, 84, 150, 2
+    col_w, col_gap = 368, 32
+    rows_n = (len(stats) + cols - 1) // cols
     seal = seal_uri()
-    height = top + row_h * len(stats) + 46 + SEAL_H - 30  # Room at the foot for the seal over the name.
+    height = top + row_h * rows_n + 46
     total_stars = sum(s.stars for s in stats)
     total_downloads = sum(s.downloads for s in stats)
     most = max((s.downloads for s in stats), default=0) or 1
-    bar_x, bar_w = 316, 140
 
     rows = []
     for i, s in enumerate(stats):
-        y = top + i * row_h
+        x = 36 + (i % cols) * (col_w + col_gap)
+        y = top + (i // cols) * row_h
+        bar_x, bar_w = x + 62, col_w - 62
         fill = max(6, round(bar_w * s.downloads / most))
         rows.append(f"""
   <g>
-    <image x="36" y="{y}" width="56" height="56" href="{icon_uri(s.app)}" clip-path="url(#round)"/>
-    <text x="106" y="{y + 25}" class="name">{escape(s.app.name)}</text>
-    <text x="106" y="{y + 48}" class="kind">{escape(s.app.kind)} · {escape(s.version)}</text>
-    <rect x="{bar_x}" y="{y + 22}" width="{bar_w}" height="12" rx="6" class="track"/>
-    <rect x="{bar_x}" y="{y + 22}" width="{fill}" height="12" rx="6" fill="{s.app.accent}"/>
-    <text x="{width - 92}" y="{y + 34}" class="num" text-anchor="end">{number(s.downloads)}</text>
-    <text x="{width - 28}" y="{y + 34}" class="num star" text-anchor="end">★ {number(s.stars)}</text>
+    <image x="{x}" y="{y}" width="48" height="48" href="{icon_uri(s.app)}" clip-path="url(#round)"/>
+    <text x="{x + 62}" y="{y + 20}" class="name">{escape(s.app.name)}</text>
+    <text x="{x + 62}" y="{y + 42}" class="kind">{escape(s.app.kind)} · {escape(s.version)}</text>
+    <text x="{x + col_w}" y="{y + 20}" class="num" text-anchor="end"><tspan class="star">↓</tspan> {number(s.downloads)}</text>
+    <text x="{x + col_w}" y="{y + 42}" class="num small" text-anchor="end"><tspan class="star">★</tspan> {number(s.stars)}</text>
+    <rect x="{bar_x}" y="{y + 54}" width="{bar_w}" height="6" rx="3" class="track"/>
+    <rect x="{bar_x}" y="{y + 54}" width="{fill}" height="6" rx="3" fill="{s.app.accent}"/>
   </g>""")
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Kai apps: {total_stars} stars, {total_downloads} downloads">
-  <title>Kai apps: {number(total_stars)} stars, {number(total_downloads)} downloads</title>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Mizuiro's apps: {total_stars} stars, {total_downloads} downloads">
+  <title>Mizuiro's apps: {number(total_stars)} stars, {number(total_downloads)} downloads</title>
   <defs>
     <clipPath id="round" clipPathUnits="objectBoundingBox"><rect width="1" height="1" rx="0.22"/></clipPath>
     <clipPath id="card"><rect width="{width}" height="{height}" rx="18"/></clipPath>
@@ -133,9 +139,10 @@ def render(stats: list[Stats], today: dt.date) -> str:
     text {{ font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }}
     .label {{ fill: #7E8A90; font-size: 13px; font-weight: 600; letter-spacing: 2.4px; }}
     .big {{ fill: #E8F1F3; font-size: 46px; font-weight: 700; }}
-    .name {{ fill: #E8F1F3; font-size: 22px; font-weight: 700; }}
-    .kind {{ fill: #7E8A90; font-size: 15px; }}
-    .num {{ fill: #E8F1F3; font-size: 19px; font-weight: 600; }}
+    .name {{ fill: #E8F1F3; font-size: 19px; font-weight: 700; }}
+    .kind {{ fill: #7E8A90; font-size: 14px; }}
+    .num {{ fill: #E8F1F3; font-size: 17px; font-weight: 600; }}
+    .small {{ font-size: 14px; }}
     .star {{ fill: #BCE2E8; }}
     .head {{ fill: #7E8A90; font-size: 12px; font-weight: 600; letter-spacing: 2px; }}
     .foot {{ fill: #5A646A; font-size: 12px; letter-spacing: 0.3px; }}
@@ -151,10 +158,8 @@ def render(stats: list[Stats], today: dt.date) -> str:
   </g>
   <text x="36" y="46" class="label">TOTAL STARS</text>
   <text x="36" y="98" class="big"><tspan fill="#BCE2E8">★</tspan> {number(total_stars)}</text>
-  <text x="316" y="46" class="label">TOTAL DOWNLOADS</text>
-  <text x="316" y="98" class="big"><tspan fill="#BCE2E8">↓</tspan> {number(total_downloads)}</text>
-  <text x="{width - 92}" y="{top - 16}" class="head" text-anchor="end">DOWNLOADS</text>
-  <text x="{width - 28}" y="{top - 16}" class="head" text-anchor="end">★</text>
+  <text x="436" y="46" class="label">TOTAL DOWNLOADS</text>
+  <text x="436" y="98" class="big"><tspan fill="#BCE2E8">↓</tspan> {number(total_downloads)}</text>
   {''.join(rows)}
   <text x="36" y="{height - 20}" class="foot">GitHub release downloads, Brewstore's included · {today.isoformat()}</text>
   <text x="{width - 28}" y="{height - 20}" class="sign" text-anchor="end">MIZUIRO</text>

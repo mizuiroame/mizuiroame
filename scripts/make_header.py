@@ -16,7 +16,7 @@ from update_stats import APPS, ROOT, icon_uri
 
 OUT = ROOT / "assets" / "header.svg"
 WIDTH, HEIGHT = 840, 210
-ICON, ICON_STEP = 52, 62
+ICON, ICON_STEP = 44, 52
 SEAL_H = 150
 WORD_H = 34
 
@@ -32,8 +32,8 @@ def render() -> str:
         x = WIDTH - 36 - ICON - (len(APPS) - 1 - i) * ICON_STEP
         icons.append(
             f'<g>'
-            f'<image x="{x}" y="72" width="{ICON}" height="{ICON}" href="{icon_uri(app)}" clip-path="url(#round)"/>'
-            f'<rect x="{x + ICON / 2 - 10}" y="{72 + ICON + 10}" width="20" height="3" rx="1.5" fill="{app.accent}"/></g>'
+            f'<image x="{x}" y="76" width="{ICON}" height="{ICON}" href="{icon_uri(app)}" clip-path="url(#round)"/>'
+            f'<rect x="{x + ICON / 2 - 10}" y="{76 + ICON + 10}" width="20" height="3" rx="1.5" fill="{app.accent}"/></g>'
         )
     seal_w = round(SEAL_H * 202 / 334)
     word_w = round(WORD_H * 611 / 122)
@@ -54,8 +54,8 @@ def render() -> str:
   </g>
   <image x="40" y="{(HEIGHT - SEAL_H) // 2}" width="{seal_w}" height="{SEAL_H}" href="{asset_uri('brand-seal.png')}"/>
   <image x="{text_x}" y="62" width="{word_w}" height="{WORD_H}" href="{asset_uri('brand-wordmark.png')}"/>
-  <text x="{text_x}" y="124" class="sub">Video, music, radio, books and file transfers</text>
-  <text x="{text_x}" y="146" class="sub">for Nintendo Switch 2.</text>
+  <text x="{text_x}" y="124" class="sub">Video, music, radio, books, flashcards</text>
+  <text x="{text_x}" y="146" class="sub">and file transfers, plus Japanese for PC games.</text>
   <text x="{text_x}" y="172" class="tag">SWITCH 2 HOMEBREW · KAIHEN</text>
   {''.join(icons)}
 </svg>

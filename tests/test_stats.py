@@ -11,22 +11,23 @@ import update_stats as us  # noqa: E402
 
 
 def sample(downloads: tuple[int, ...]) -> list[us.Stats]:
+    assert len(downloads) == len(us.APPS), "one number per app"
     return [us.Stats(app, i + 1, d, f"v1.{i}.0") for i, (app, d) in enumerate(zip(us.APPS, downloads))]
 
 
 class RenderTest(unittest.TestCase):
     def test_stats_card_is_valid_svg_with_totals(self) -> None:
-        svg = us.render(sample((1200, 300, 0, 0, 45)), dt.date(2026, 11, 23))
+        svg = us.render(sample((1200, 300, 0, 0, 45, 0, 0)), dt.date(2026, 11, 23))
         root = ET.fromstring(svg)
         self.assertTrue(root.tag.endswith("svg"))
         self.assertIn("1,545", svg)
-        self.assertIn("</tspan> 15</text>", svg)
+        self.assertIn("</tspan> 28</text>", svg)
         self.assertIn("· 2026-11-23", svg)
         for app in us.APPS:
             self.assertIn(app.name, svg)
 
     def test_no_downloads_still_draws_bars(self) -> None:
-        svg = us.render(sample((0, 0, 0, 0, 0)), dt.date(2026, 1, 1))
+        svg = us.render(sample((0, 0, 0, 0, 0, 0, 0)), dt.date(2026, 1, 1))
         ET.fromstring(svg)
         self.assertIn('width="6"', svg)
 
@@ -37,6 +38,13 @@ class RenderTest(unittest.TestCase):
     def test_header_is_valid_svg(self) -> None:
         root = ET.fromstring(make_header.render())
         self.assertTrue(root.tag.endswith("svg"))
+
+    def test_header_has_every_app(self) -> None:
+        self.assertEqual(make_header.render().count('clip-path="url(#round)"'), len(us.APPS))
+
+    def test_icon_name_can_differ_from_repo(self) -> None:
+        app = next(a for a in us.APPS if a.repo == "kanji-lens")
+        self.assertTrue(us.icon_uri(app).startswith("data:image/png;base64,"))
 
 
 class FetchTest(unittest.TestCase):
