@@ -63,6 +63,17 @@ Drag and drop both ways, transfers that resume after a cut, and names the consol
 
 <sub>Updated every day by a GitHub Action. Downloads are of the release files on GitHub, which Brewstore installs from too.</sub>
 
+## Beyond the Switch 2
+
+### <img src="assets/icons/kanjilens-256.png" width="28" align="center" alt=""> [KanjiLens](https://github.com/mizuiroame/kanji-lens)
+
+<img src="https://img.shields.io/github/v/release/mizuiroame/kanji-lens?style=flat-square&label=&color=D9472B" alt="version"> <img src="https://img.shields.io/github/stars/mizuiroame/kanji-lens?style=flat-square&label=%E2%98%85&color=1C2026" alt="stars">
+
+A Windows app to read Japanese in PC games: **point at any word** in the game for its reading, meaning and **JLPT level**, the whole sentence with furigana, and a translation.
+Furigana only on what you don't know yet (mark words and kanji as known), an offline dictionary, and it never takes clicks from the game.
+
+<a href="https://github.com/mizuiroame/kanji-lens"><img src="https://raw.githubusercontent.com/mizuiroame/kanji-lens/main/docs/hover.png" alt="KanjiLens explaining a word in a game's dialogue box" width="100%"></a>
+
 ## How they're made
 
 Written with AI, directed and tested by a person: I'm a mechatronics engineer, I decide the design, review the code and try every feature on the console before it's released. The apps have thousands of automated tests, security reviews and a `SECURITY.md` each.
