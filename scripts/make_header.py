@@ -16,7 +16,8 @@ from update_stats import APPS, ROOT, icon_uri
 
 OUT = ROOT / "assets" / "header.svg"
 WIDTH, HEIGHT = 840, 210
-ICON, ICON_STEP = 44, 52
+ICON, ICON_GAP = 50, 14
+ROW_Y = (34, 116)  # The two rows of icons.
 SEAL_H = 150
 WORD_H = 34
 
@@ -27,13 +28,21 @@ def asset_uri(name: str) -> str:
 
 
 def render() -> str:
+    # Two rows at the right, the second centered under the first, clear of the text.
+    per_row = (len(APPS) + 1) // 2
+    block_w = per_row * ICON + (per_row - 1) * ICON_GAP
+    right = WIDTH - 40
     icons = []
     for i, app in enumerate(APPS):
-        x = WIDTH - 36 - ICON - (len(APPS) - 1 - i) * ICON_STEP
+        row, col = divmod(i, per_row)
+        in_row = min(per_row, len(APPS) - row * per_row)
+        row_w = in_row * ICON + (in_row - 1) * ICON_GAP
+        x = right - block_w + (block_w - row_w) / 2 + col * (ICON + ICON_GAP)
+        y = ROW_Y[row]
         icons.append(
             f'<g>'
-            f'<image x="{x}" y="76" width="{ICON}" height="{ICON}" href="{icon_uri(app)}" clip-path="url(#round)"/>'
-            f'<rect x="{x + ICON / 2 - 10}" y="{76 + ICON + 10}" width="20" height="3" rx="1.5" fill="{app.accent}"/></g>'
+            f'<image x="{x:g}" y="{y}" width="{ICON}" height="{ICON}" href="{icon_uri(app)}" clip-path="url(#round)"/>'
+            f'<rect x="{x + ICON / 2 - 10:g}" y="{y + ICON + 7}" width="20" height="3" rx="1.5" fill="{app.accent}"/></g>'
         )
     seal_w = round(SEAL_H * 202 / 334)
     word_w = round(WORD_H * 611 / 122)
