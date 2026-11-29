@@ -46,6 +46,15 @@ Ten text sizes, four page colors, two pages side by side, zoom on comics, bookma
 
 <a href="https://github.com/mizuiroame/kaireader"><img src="https://raw.githubusercontent.com/mizuiroame/kaireader/main/docs/screenshots/library.png" alt="KaiReader's library of covers" width="100%"></a>
 
+### <img src="assets/icons/kaicards-256.png" width="28" align="center" alt=""> [KaiCards](https://github.com/mizuiroame/kaicards)
+
+<img src="https://img.shields.io/github/v/release/mizuiroame/kaicards?style=flat-square&label=&color=36C8D8" alt="version"> <img src="https://img.shields.io/github/downloads/mizuiroame/kaicards/total?style=flat-square&label=downloads&color=1C2026" alt="downloads"> <img src="https://img.shields.io/github/stars/mizuiroame/kaicards?style=flat-square&label=%E2%98%85&color=1C2026" alt="stars">
+
+Flashcards that study the decks you make in **Anki**: import an `.apkg` or `.colpkg` with its scheduling, pictures and sounds.
+Review with **Again, Hard, Good, Easy** on **FSRS-6** or SM-2, with cloze deletions, furigana over the kanji, typed answers, a card browser and stats.
+
+<a href="https://github.com/mizuiroame/kaicards"><img src="https://raw.githubusercontent.com/mizuiroame/kaicards/main/docs/screenshots/review.png" alt="KaiCards' reviewer: a card's answer with furigana and the four buttons" width="100%"></a>
+
 ### <img src="assets/icons/kaidrop-256.png" width="28" align="center" alt=""> [KaiDrop](https://github.com/mizuiroame/kaidrop)
 
 <img src="https://img.shields.io/github/v/release/mizuiroame/kaidrop?style=flat-square&label=&color=5DE0A6" alt="version"> <img src="https://img.shields.io/github/downloads/mizuiroame/kaidrop/total?style=flat-square&label=downloads&color=1C2026" alt="downloads"> <img src="https://img.shields.io/github/stars/mizuiroame/kaidrop?style=flat-square&label=%E2%98%85&color=1C2026" alt="stars">

@@ -37,6 +37,7 @@ APPS = (
     App("kaiplayer", "KaiPlayer", "Music player", "#FF6C9D"),
     App("kairadio", "KaiRadio", "Radio and podcasts", "#4FC2F8"),
     App("kaireader", "KaiReader", "Book reader", "#F2B54A"),
+    App("kaicards", "KaiCards", "Flashcards", "#36C8D8"),
     App("kaidrop", "KaiDrop", "PC to console transfers", "#5DE0A6"),
 )
 
