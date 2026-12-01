@@ -63,8 +63,8 @@ def render() -> str:
   </g>
   <image x="40" y="{(HEIGHT - SEAL_H) // 2}" width="{seal_w}" height="{SEAL_H}" href="{asset_uri('brand-seal.png')}"/>
   <image x="{text_x}" y="62" width="{word_w}" height="{WORD_H}" href="{asset_uri('brand-wordmark.png')}"/>
-  <text x="{text_x}" y="124" class="sub">Video, music, radio, books, flashcards</text>
-  <text x="{text_x}" y="146" class="sub">and file transfers, plus Japanese for PC games.</text>
+  <text x="{text_x}" y="124" class="sub">Video, music, radio, books, photos, flashcards</text>
+  <text x="{text_x}" y="146" class="sub">and Japanese, plus file transfers and PC games.</text>
   <text x="{text_x}" y="172" class="tag">SWITCH 2 HOMEBREW · KAIHEN</text>
   {''.join(icons)}
 </svg>

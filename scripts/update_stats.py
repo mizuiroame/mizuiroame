@@ -39,6 +39,8 @@ APPS = (
     App("kairadio", "KaiRadio", "Radio and podcasts", "#4FC2F8"),
     App("kaireader", "KaiReader", "Book reader", "#F2B54A"),
     App("kaicards", "KaiCards", "Flashcards", "#36C8D8"),
+    App("kaiphotos", "KaiPhotos", "Photo viewer", "#2FD0C4"),
+    App("kaijisho", "KaiJisho", "Japanese dictionary", "#E8573A"),
     App("kaidrop", "KaiDrop", "PC to console transfers", "#5DE0A6"),
     App("kanji-lens", "KanjiLens", "Japanese in PC games", "#D9472B", "kanjilens"),
 )

@@ -4,7 +4,7 @@
 
 <p align="center">
   Native apps for <b>Nintendo Switch 2</b> on <a href="https://github.com/ouncebrew">kaiHEN</a>, plus a PC tool to fill the console.
-  The console apps install from <b>Brewstore</b> and most come in 9 languages. All of them are open source.
+  Most console apps install from <b>Brewstore</b> and come in 9 languages. All of them are open source.
 </p>
 
 ## Switch 2 apps
@@ -50,6 +50,20 @@
 <h3><img src="assets/icons/kaidrop-256.png" width="24" align="center" alt=""> <a href="https://github.com/mizuiroame/kaidrop">KaiDrop</a></h3>
 <img src="https://img.shields.io/github/v/release/mizuiroame/kaidrop?style=flat-square&label=&color=5DE0A6" alt="version"> <img src="https://img.shields.io/github/downloads/mizuiroame/kaidrop/total?style=flat-square&label=%E2%86%93&color=1C2026" alt="downloads">
 <p>A <b>Windows app</b> to send music, videos and anything else to the console. Drag and drop both ways, resumed transfers, names the console can list.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/mizuiroame/kaiphotos"><img src="https://raw.githubusercontent.com/mizuiroame/kaiphotos/main/docs/screenshots/photos.png" alt="KaiPhotos' timeline of photos" width="100%"></a>
+<h3><img src="assets/icons/kaiphotos-256.png" width="24" align="center" alt=""> <a href="https://github.com/mizuiroame/kaiphotos">KaiPhotos</a></h3>
+<img src="https://img.shields.io/github/v/release/mizuiroame/kaiphotos?style=flat-square&label=&color=2FD0C4" alt="version"> <img src="https://img.shields.io/github/downloads/mizuiroame/kaiphotos/total?style=flat-square&label=%E2%86%93&color=1C2026" alt="downloads">
+<p>Your <b>photos</b> on the SD card by date, album and folder, zoomed to every pixel, with favorites and a slideshow. It only reads. <b>New, first version</b>: from GitHub.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/mizuiroame/kaijisho"><img src="https://raw.githubusercontent.com/mizuiroame/kaijisho/main/docs/screenshots/word.png" alt="KaiJisho's page for a Japanese word" width="100%"></a>
+<h3><img src="assets/icons/kaijisho-256.png" width="24" align="center" alt=""> <a href="https://github.com/mizuiroame/kaijisho">KaiJisho</a></h3>
+<img src="https://img.shields.io/github/v/release/mizuiroame/kaijisho?style=flat-square&label=&color=E8573A" alt="version"> <img src="https://img.shields.io/github/downloads/mizuiroame/kaijisho/total?style=flat-square&label=%E2%86%93&color=1C2026" alt="downloads">
+<p>An offline <b>Japanese dictionary</b>: Japanese, romaji or English, conjugated words, and kanji with their strokes drawn. <b>New, first version</b>: from GitHub.</p>
 </td>
 </tr>
 </table>
