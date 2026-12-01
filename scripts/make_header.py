@@ -16,8 +16,8 @@ from update_stats import APPS, ROOT, icon_uri
 
 OUT = ROOT / "assets" / "header.svg"
 WIDTH, HEIGHT = 840, 210
-ICON, ICON_GAP = 50, 14
-ROW_Y = (34, 116)  # The two rows of icons.
+ICON, ICON_GAP = 42, 10
+ROW_Y = (42, 118)  # The two rows of icons.
 SEAL_H = 150
 WORD_H = 34
 
@@ -63,7 +63,7 @@ def render() -> str:
   </g>
   <image x="40" y="{(HEIGHT - SEAL_H) // 2}" width="{seal_w}" height="{SEAL_H}" href="{asset_uri('brand-seal.png')}"/>
   <image x="{text_x}" y="62" width="{word_w}" height="{WORD_H}" href="{asset_uri('brand-wordmark.png')}"/>
-  <text x="{text_x}" y="124" class="sub">Video, music, radio, books, photos, flashcards</text>
+  <text x="{text_x}" y="124" class="sub">Video, music, radio, books, photos, notes, study</text>
   <text x="{text_x}" y="146" class="sub">and Japanese, plus file transfers and PC games.</text>
   <text x="{text_x}" y="172" class="tag">SWITCH 2 HOMEBREW · KAIHEN</text>
   {''.join(icons)}

@@ -41,6 +41,8 @@ APPS = (
     App("kaicards", "KaiCards", "Flashcards", "#36C8D8"),
     App("kaiphotos", "KaiPhotos", "Photo viewer", "#2FD0C4"),
     App("kaijisho", "KaiJisho", "Japanese dictionary", "#E8573A"),
+    App("kaijam", "KaiJam", "Metronome and tuner", "#A78BFA"),
+    App("kaicanvas", "KaiCanvas", "Notes and drawing", "#5BD68E"),
     App("kaidrop", "KaiDrop", "PC to console transfers", "#5DE0A6"),
     App("kanji-lens", "KanjiLens", "Japanese in PC games", "#D9472B", "kanjilens"),
 )
