@@ -63,7 +63,7 @@
 <a href="https://github.com/mizuiroame/kaijisho"><img src="https://raw.githubusercontent.com/mizuiroame/kaijisho/main/docs/screenshots/word.png" alt="KaiJisho's page for a Japanese word" width="100%"></a>
 <h3><img src="assets/icons/kaijisho-256.png" width="24" align="center" alt=""> <a href="https://github.com/mizuiroame/kaijisho">KaiJisho</a></h3>
 <img src="https://img.shields.io/github/v/release/mizuiroame/kaijisho?style=flat-square&label=&color=E8573A" alt="version"> <img src="https://img.shields.io/github/downloads/mizuiroame/kaijisho/total?style=flat-square&label=%E2%86%93&color=1C2026" alt="downloads">
-<p>An offline <b>Japanese dictionary</b>: Japanese, romaji or English, conjugated words, and kanji with their strokes drawn. <b>New, first version</b>: from GitHub.</p>
+<p>An offline <b>Japanese dictionary</b>: Japanese, romaji or English, conjugated words, kanji you can write with a finger, and JLPT levels. <b>New in 0.2</b>: from GitHub.</p>
 </td>
 </tr>
 <tr>
