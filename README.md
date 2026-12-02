@@ -57,7 +57,7 @@
 <a href="https://github.com/mizuiroame/kaiphotos"><img src="https://raw.githubusercontent.com/mizuiroame/kaiphotos/main/docs/screenshots/photos.png" alt="KaiPhotos' timeline of photos" width="100%"></a>
 <h3><img src="assets/icons/kaiphotos-256.png" width="24" align="center" alt=""> <a href="https://github.com/mizuiroame/kaiphotos">KaiPhotos</a></h3>
 <img src="https://img.shields.io/github/v/release/mizuiroame/kaiphotos?style=flat-square&label=&color=2FD0C4" alt="version"> <img src="https://img.shields.io/github/downloads/mizuiroame/kaiphotos/total?style=flat-square&label=%E2%86%93&color=1C2026" alt="downloads">
-<p>Your <b>photos</b> on the SD card by date, album and folder, zoomed to every pixel, with favorites and a slideshow. It only reads. <b>New in 0.2</b>: the console's captures, and nine languages.</p>
+<p>Your <b>photos</b> on the SD card by date, album and folder, zoomed to every pixel, with favorites and a slideshow. It only reads. <b>New in 0.2</b>: the console's captures, and it says when there's a new version.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mizuiroame/kaijisho"><img src="https://raw.githubusercontent.com/mizuiroame/kaijisho/main/docs/screenshots/word.png" alt="KaiJisho's page for a Japanese word" width="100%"></a>
