@@ -57,7 +57,7 @@
 <a href="https://github.com/mizuiroame/kaiphotos"><img src="https://raw.githubusercontent.com/mizuiroame/kaiphotos/main/docs/screenshots/photos.png" alt="KaiPhotos' timeline of photos" width="100%"></a>
 <h3><img src="assets/icons/kaiphotos-256.png" width="24" align="center" alt=""> <a href="https://github.com/mizuiroame/kaiphotos">KaiPhotos</a></h3>
 <img src="https://img.shields.io/github/v/release/mizuiroame/kaiphotos?style=flat-square&label=&color=2FD0C4" alt="version"> <img src="https://img.shields.io/github/downloads/mizuiroame/kaiphotos/total?style=flat-square&label=%E2%86%93&color=1C2026" alt="downloads">
-<p>Your <b>photos</b> on the SD card by date, album and folder, zoomed to every pixel, with favorites and a slideshow. It only reads. <b>New in 0.2</b>: the console's captures, and it says when there's a new version.</p>
+<p>Your <b>photos</b> on the SD card by date, album and folder, zoomed to every pixel, with favorites and a slideshow. It only reads. <b>New in 1.0</b>: the captures in the console's memory, and a network folder (SMB, WebDAV, Nextcloud).</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mizuiroame/kaijisho"><img src="https://raw.githubusercontent.com/mizuiroame/kaijisho/main/docs/screenshots/word.png" alt="KaiJisho's page for a Japanese word" width="100%"></a>
@@ -71,13 +71,13 @@
 <a href="https://github.com/mizuiroame/kaijam"><img src="https://raw.githubusercontent.com/mizuiroame/kaijam/main/docs/screenshots/metronome.png" alt="KaiJam's metronome" width="100%"></a>
 <h3><img src="assets/icons/kaijam-256.png" width="24" align="center" alt=""> <a href="https://github.com/mizuiroame/kaijam">KaiJam</a></h3>
 <img src="https://img.shields.io/github/v/release/mizuiroame/kaijam?style=flat-square&label=&color=A78BFA" alt="version"> <img src="https://img.shields.io/github/downloads/mizuiroame/kaijam/total?style=flat-square&label=%E2%86%93&color=1C2026" alt="downloads">
-<p>A <b>metronome</b> that never drifts, reference tones, and a <b>tuner</b> for plucked strings with the console's microphone. <b>New in 0.2</b>: a practice counter, and nine languages.</p>
+<p>A <b>metronome</b> that never drifts, reference tones, and a <b>tuner</b> for plucked strings with the console's microphone. <b>New in 1.0</b>: a speed trainer, silent bars, count-in, saved setups, drones and polyrhythms.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mizuiroame/kaicanvas"><img src="https://raw.githubusercontent.com/mizuiroame/kaicanvas/main/docs/screenshots/canvas.png" alt="A page of handwritten notes in KaiCanvas" width="100%"></a>
 <h3><img src="assets/icons/kaicanvas-256.png" width="24" align="center" alt=""> <a href="https://github.com/mizuiroame/kaicanvas">KaiCanvas</a></h3>
 <img src="https://img.shields.io/github/v/release/mizuiroame/kaicanvas?style=flat-square&label=&color=5BD68E" alt="version"> <img src="https://img.shields.io/github/downloads/mizuiroame/kaicanvas/total?style=flat-square&label=%E2%86%93&color=1C2026" alt="downloads">
-<p><b>Notes and drawing</b> in notebooks, by finger, stick or a Joy-Con 2 as a mouse, saved as you draw. <b>New in 0.2</b>: pages as pictures, and nine languages.</p>
+<p><b>Notes and drawing</b> in notebooks, by finger, stick or a Joy-Con 2 as a mouse, saved as you draw. <b>New in 1.0</b>: text, PDF, shapes, brushes, layers, symmetry and pixel art.</p>
 </td>
 </tr>
 </table>
