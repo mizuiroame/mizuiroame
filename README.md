@@ -57,7 +57,7 @@
 <a href="https://github.com/mizuiroame/kaiphotos"><img src="https://raw.githubusercontent.com/mizuiroame/kaiphotos/main/docs/screenshots/photos.png" alt="KaiPhotos' timeline of photos" width="100%"></a>
 <h3><img src="assets/icons/kaiphotos-256.png" width="24" align="center" alt=""> <a href="https://github.com/mizuiroame/kaiphotos">KaiPhotos</a></h3>
 <img src="https://img.shields.io/github/v/release/mizuiroame/kaiphotos?style=flat-square&label=&color=2FD0C4" alt="version"> <img src="https://img.shields.io/github/downloads/mizuiroame/kaiphotos/total?style=flat-square&label=%E2%86%93&color=1C2026" alt="downloads">
-<p>Your <b>photos</b> on the SD card by date, album and folder, zoomed to every pixel, with favorites and a slideshow. It only reads. <b>New in 1.0</b>: the captures in the console's memory, and a network folder (SMB, WebDAV, Nextcloud).</p>
+<p>Your <b>photos</b> on the SD card by date, album and folder, zoomed to every pixel, with favorites and a slideshow, from the console's captures and a network folder too. <b>New in 1.1</b>: copy to the microSD, send to the network folder, and share with a phone on the same Wi-Fi.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mizuiroame/kaijisho"><img src="https://raw.githubusercontent.com/mizuiroame/kaijisho/main/docs/screenshots/word.png" alt="KaiJisho's page for a Japanese word" width="100%"></a>
